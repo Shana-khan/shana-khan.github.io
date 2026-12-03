@@ -1,4 +1,4 @@
-# Bloquer uniquement ces 2 pages pour les IA
+# Bloquer uniquement ces 4 pages pour les IA
 
 User-agent: Google-Extended
 User-agent: GPTBot
@@ -10,6 +10,8 @@ User-agent: meta-externalagent
 
 Disallow: /vampires/ordo-draconis-rubri.html
 Disallow: /vampires/irina-bibescu.html
+Disallow: /vampires/codex_sanguinis_rubri.html
+Disallow: /vampires/brotherhood-black-water.html
 
 # Tout le reste est autorisé
 User-agent: *
